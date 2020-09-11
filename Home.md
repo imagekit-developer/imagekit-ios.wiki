@@ -2,7 +2,7 @@
 
 ## Classes
 
-  - [ImageKit](/ImageKit)
+  - [ImageKit](./ImageKit)
   - [ImagekitUrlConstructor](/ImagekitUrlConstructor)
   - [ImageKitUploader](/ImageKitUploader)
 
